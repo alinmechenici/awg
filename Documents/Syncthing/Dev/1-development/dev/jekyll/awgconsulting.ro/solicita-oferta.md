@@ -181,7 +181,7 @@ Completează formularul de mai jos pentru a primi o ofertă detaliată adaptată
 .packages-section {
   margin: 4rem 0;
   padding: 3rem 0;
-  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  background: var(--card-bg, #292929) !important;
 }
 
 .packages-section h2 {
